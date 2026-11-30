@@ -1,4 +1,4 @@
-// 1............😙....😙...bっっjんj..😙.....ddggg.ff....hhhsf00ffffsf..
+// 1............😙....😙...bっっjddんj..😙.....ddggg.ff....hhhsf00ffffsf..
 // function jusKHaw() {
 //   console.log("ai now lemon jus!");
 // }
