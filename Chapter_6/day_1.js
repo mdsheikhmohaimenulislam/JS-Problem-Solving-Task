@@ -1,6 +1,6 @@
 // const numbers = [71,72,73,74,75,76]
 // console.log(numbers.length)
-//kkkdddddd
+//kkkddddddddd
 // const fruit = ["apple", "banana", "orange", "mango", "guava"];
 // console.log(fruit) 
 
