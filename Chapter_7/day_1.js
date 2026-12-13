@@ -25,7 +25,7 @@
 //   console.log(bookItems);
 // }
 
-//…................🤭🤭.....dddddd....... 😉😤............
+//…................🤭🤭.....dddddd...555.... 😉😤............
 
 // const anime = ["one piece", "hero academic", "black cover"," book of espEr"]
 // for(const items of anime){
