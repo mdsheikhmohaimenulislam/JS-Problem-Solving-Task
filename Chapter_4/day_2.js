@@ -25,4 +25,4 @@
 // }
 // console.log(min([10, 20, 4, 45, 990]))
 
-//,,,,,,,,,,,,,,,,,/,,,,,,,lll,kkk,,dddddddd,,,,2222dddd,,,,ddddd
+//,,,,,,,,,,,,,,,ddd,,/,,,,,,,lll,kkk,,dddddddd,,,,2222dddd,,,,ddddd
